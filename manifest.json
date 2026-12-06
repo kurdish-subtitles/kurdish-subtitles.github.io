@@ -1,0 +1,20 @@
+{
+  "id": "com.mohamad.kurdish.subtitles",
+  "version": "1.0.0",
+  "name": "Kurdish Subtitles",
+  "description": "Kurdish (Badini / Sorani) subtitles for movies and series, translated by Mohamad.",
+  "logo": "https://kurdish-subtitles.github.io/logo.png",
+  "background": "https://kurdish-subtitles.github.io/logo.png",
+  "resources": [
+    "subtitles"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt",
+    "kitsu:"
+  ],
+  "catalogs": []
+}
